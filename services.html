@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Работы и услуги — Наладка АСУ ТП</title>
+    <meta name="description" content="Перечень работ по наладке АСУ ТП: обследование, настройка, испытания, отчётность." />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand">
+          <a href="index.html" aria-label="На главную">
+            <img src="assets/logo.png" alt="Логотип ASUSHKA" width="44" height="44" style="border-radius:14px; box-shadow:var(--shadow)" />
+          </a>
+          <div>
+            <div class="brand-title">Наладка АСУ ТП</div>
+            <div class="brand-subtitle">энергетические объекты • ПНР • диагностика • отчётность</div>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button class="btn btn-secondary" type="button" data-action="theme-toggle" aria-pressed="false">Тема: авто</button>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Основное меню">
+        <div class="container nav-row">
+          <a class="nav-link" href="index.html">Главная</a>
+          <a class="nav-link" href="about.html">О направлении</a>
+          <a class="nav-link is-active" href="services.html">Работы и услуги</a>
+          <a class="nav-link" href="projects.html">Примеры</a>
+          <a class="nav-link" href="media.html">Медиа</a>
+          <a class="nav-link" href="contact.html">Контакты</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="container grid">
+        <section class="card">
+          <h1 style="margin:0 0 10px">Работы и услуги</h1>
+          <p class="muted">
+            Ниже — пример перечня работ (структурированный текст + списки). Для табличного представления примеров перейдите на страницу
+            <a href="projects.html">«Примеры»</a>.
+          </p>
+
+          <h2>Пусконаладочные работы (ПНР)</h2>
+          <ul>
+            <li><strong>Проверка I/O</strong>: соответствие сигналов, полярность, диапазоны, диагностические биты.</li>
+            <li><strong>Настройка сетей</strong>: IP-план, VLAN (при необходимости), резервирование, NTP/PTP.</li>
+            <li><strong>SCADA</strong>: экраны, алармы, тренды, архивирование, отчёты смены/сутки.</li>
+            <li><strong>Алгоритмы</strong>: ПИД-регуляторы, блокировки, защиты, последовательности (пуски/остановы).</li>
+          </ul>
+
+          <h2>Испытания и проверки</h2>
+          <ol>
+            <li><strong>Функциональные испытания</strong> по ПМИ</li>
+            <li><strong>Проверка журналов событий</strong> и корректности временных меток</li>
+            <li><strong>Проверка аварийной сигнализации</strong> и квитирования</li>
+            <li><strong>Тестирование резервирования</strong> (каналы, контроллеры, серверы, архивы)</li>
+          </ol>
+
+          <h2>Отчётность (пример блочной вёрстки)</h2>
+          <div class="media-grid">
+            <div class="card" style="box-shadow:none">
+              <h3 style="margin-top:0">Протоколы</h3>
+              <p class="muted">Фиксация результатов измерений, проверок и испытаний.</p>
+              <ul>
+                <li>протокол проверки цепей</li>
+                <li>протокол функциональных испытаний</li>
+                <li>лист замечаний</li>
+              </ul>
+            </div>
+            <div class="card" style="box-shadow:none">
+              <h3 style="margin-top:0">Итоговый отчёт</h3>
+              <p class="muted">Сводка по выполненным работам, ограничениям и рекомендациям.</p>
+              <ul>
+                <li>конфигурации и версии ПО</li>
+                <li>результаты тестов</li>
+                <li>рекомендации по эксплуатации</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <aside class="card">
+          <h2>Мини‑FAQ</h2>
+          <details open>
+            <summary>Что входит в «наладку»?</summary>
+            <div class="muted" style="margin-top:8px">
+              Проверка сигналов, настройка ПО и сетей, испытания алгоритмов и оформление протоколов/актов.
+            </div>
+          </details>
+          <details>
+            <summary>Где на сайте таблица?</summary>
+            <div class="muted" style="margin-top:8px">
+              На странице <a href="projects.html">«Примеры»</a> — там есть поиск по таблице (JavaScript).
+            </div>
+          </details>
+          <details>
+            <summary>Как связаться?</summary>
+            <div class="muted" style="margin-top:8px">
+              Через форму на странице <a href="contact.html">«Контакты»</a>.
+            </div>
+          </details>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div><strong>Разработчик:</strong> Куприянов Д.Р. • учебный проект</div>
+        <div class="muted">Ссылки: <a href="index.html">главная</a> • <a href="contact.html">контакты</a></div>
+      </div>
+    </footer>
+  </body>
+</html>
+

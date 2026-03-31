@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Контакты — Наладка АСУ ТП</title>
+    <meta name="description" content="Контакты и форма с полями разных типов. Есть JavaScript-проверка." />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand">
+          <a href="index.html" aria-label="На главную">
+            <img src="assets/logo.png" alt="Логотип ASUSHKA" width="44" height="44" style="border-radius:14px; box-shadow:var(--shadow)" />
+          </a>
+          <div>
+            <div class="brand-title">Наладка АСУ ТП</div>
+            <div class="brand-subtitle">энергетические объекты • ПНР • диагностика • отчётность</div>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button class="btn btn-secondary" type="button" data-action="theme-toggle" aria-pressed="false">Тема: авто</button>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Основное меню">
+        <div class="container nav-row">
+          <a class="nav-link" href="index.html">Главная</a>
+          <a class="nav-link" href="about.html">О направлении</a>
+          <a class="nav-link" href="services.html">Работы и услуги</a>
+          <a class="nav-link" href="projects.html">Примеры</a>
+          <a class="nav-link" href="media.html">Медиа</a>
+          <a class="nav-link is-active" href="contact.html">Контакты</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="container grid">
+        <section class="card">
+          <h1 style="margin:0 0 10px">Контакты и форма</h1>
+          <p class="muted">
+            Это учебная форма: она показывает поля разных типов и проверку ввода (JavaScript). Реальной отправки на сервер нет.
+          </p>
+
+          <h2>Основные ссылки на разработчика</h2>
+          <ul>
+            <li><strong>E-mail</strong>: <a href="mailto:student@example.com">student@example.com</a></li>
+            <li><strong>Телефон</strong>: <a href="tel:+79990000000">+7 (999) 000‑00‑00</a></li>
+            <li><strong>Профиль</strong>: <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a> (пример ссылки)</li>
+          </ul>
+
+          <h2>Форма заявки</h2>
+          <form class="form" data-contact-form>
+            <div class="field">
+              <label for="name">Имя</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="Например: Иван" required />
+              <div class="hint">Минимум 2 символа.</div>
+            </div>
+
+            <div class="field">
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required />
+              <div class="hint">Используется только для проверки в учебной версии.</div>
+            </div>
+
+            <div class="field">
+              <label for="object">Тип объекта (список)</label>
+              <select id="object" name="object">
+                <option value="boiler">Котельная</option>
+                <option value="chp">ТЭЦ</option>
+                <option value="substation">Подстанция</option>
+                <option value="hydro">ГЭС</option>
+                <option value="other">Другое</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="priority">Приоритет</label>
+              <select id="priority" name="priority">
+                <option value="normal">Обычный</option>
+                <option value="high">Высокий</option>
+                <option value="emergency">Аварийный</option>
+              </select>
+            </div>
+
+            <div class="field field-full">
+              <label>Необходимые работы (переключатели)</label>
+              <div class="hint">Выберите один вариант.</div>
+              <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:6px">
+                <label class="pill" style="cursor:pointer">
+                  <input type="radio" name="work" value="ppr" checked />
+                  ПНР
+                </label>
+                <label class="pill" style="cursor:pointer">
+                  <input type="radio" name="work" value="diagnostics" />
+                  Диагностика
+                </label>
+                <label class="pill" style="cursor:pointer">
+                  <input type="radio" name="work" value="scada" />
+                  SCADA/экраны
+                </label>
+                <label class="pill" style="cursor:pointer">
+                  <input type="radio" name="work" value="net" />
+                  Сеть/связь
+                </label>
+              </div>
+            </div>
+
+            <div class="field field-full">
+              <label for="message">Описание</label>
+              <textarea id="message" name="message" placeholder="Опишите задачу: объект, подсистема, симптомы/цель, сроки..." required></textarea>
+              <div class="hint">Минимум 10 символов.</div>
+            </div>
+
+            <div class="field field-full">
+              <label class="pill" style="cursor:pointer; width:fit-content">
+                <input type="checkbox" name="agree" />
+                Согласен(на) на обработку данных (учебная версия)
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Проверить и “отправить”</button>
+              <button class="btn" type="reset">Очистить</button>
+              <a class="btn btn-secondary" href="index.html">На главную</a>
+            </div>
+
+            <div class="field field-full">
+              <div class="muted" data-form-status>Заполните поля и нажмите кнопку отправки.</div>
+            </div>
+          </form>
+        </section>
+
+        <aside class="card">
+          <h2>Где что проверяется</h2>
+          <ul>
+            <li><strong>Тема</strong>: кнопка в шапке (JavaScript + localStorage).</li>
+            <li><strong>Таблица</strong>: на странице «Примеры» фильтр строк.</li>
+            <li><strong>Форма</strong>: тут проверяются имя, e-mail, длина сообщения и чекбокс согласия.</li>
+          </ul>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div><strong>Разработчик:</strong> Куприянов Д.Р. • учебный проект</div>
+        <div class="muted">Документ: <a href="info-model.html">информационная модель</a></div>
+      </div>
+    </footer>
+  </body>
+</html>
+

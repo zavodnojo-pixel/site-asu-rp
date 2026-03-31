@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Примеры — Наладка АСУ ТП</title>
+    <meta name="description" content="Примеры работ и таблица. Есть поиск по строкам (JavaScript)." />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand">
+          <a href="index.html" aria-label="На главную">
+            <img src="assets/logo.png" alt="Логотип ASUSHKA" width="44" height="44" style="border-radius:14px; box-shadow:var(--shadow)" />
+          </a>
+          <div>
+            <div class="brand-title">Наладка АСУ ТП</div>
+            <div class="brand-subtitle">энергетические объекты • ПНР • диагностика • отчётность</div>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button class="btn btn-secondary" type="button" data-action="theme-toggle" aria-pressed="false">Тема: авто</button>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Основное меню">
+        <div class="container nav-row">
+          <a class="nav-link" href="index.html">Главная</a>
+          <a class="nav-link" href="about.html">О направлении</a>
+          <a class="nav-link" href="services.html">Работы и услуги</a>
+          <a class="nav-link is-active" href="projects.html">Примеры</a>
+          <a class="nav-link" href="media.html">Медиа</a>
+          <a class="nav-link" href="contact.html">Контакты</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="container">
+        <section class="card">
+          <h1 style="margin:0 0 10px">Примеры работ (таблица)</h1>
+          <p class="muted">
+            Ниже — учебная таблица примеров. Введите текст в поле поиска, чтобы отфильтровать строки (это делает JavaScript).
+          </p>
+
+          <div class="field" style="max-width:520px">
+            <label for="q">Поиск по таблице</label>
+            <input id="q" type="search" placeholder="Например: SCADA, ПЛК, архив, защит" data-table-filter />
+            <div class="hint">Фильтрация ищет совпадения по всей строке.</div>
+          </div>
+
+          <div class="table-wrap" style="margin-top:12px">
+            <table aria-label="Примеры наладочных работ" data-table>
+              <thead>
+                <tr>
+                  <th style="width:170px">Объект</th>
+                  <th style="width:180px">Подсистема</th>
+                  <th style="width:210px">Задачи</th>
+                  <th>Результат</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Котельная</td>
+                  <td>SCADA/HMI</td>
+                  <td>экраны, алармы, тренды</td>
+                  <td>оператор видит режимы, события и графики параметров</td>
+                </tr>
+                <tr>
+                  <td>ТЭЦ</td>
+                  <td>ПЛК + I/O</td>
+                  <td>проверка сигналов, калибровка диапазонов</td>
+                  <td>сигналы соответствуют полевым цепям, корректные единицы измерения</td>
+                </tr>
+                <tr>
+                  <td>Подстанция</td>
+                  <td>Связь/Протоколы</td>
+                  <td>Modbus, IEC 60870, OPC</td>
+                  <td>устойчивая передача телеметрии и команд, логирование ошибок</td>
+                </tr>
+                <tr>
+                  <td>ГЭС</td>
+                  <td>Архивирование</td>
+                  <td>архив параметров, отчёты смены/сутки</td>
+                  <td>автоматические отчёты и долгосрочное хранение данных</td>
+                </tr>
+                <tr>
+                  <td>Теплосеть</td>
+                  <td>Алгоритмы</td>
+                  <td>ПИД-регуляторы, блокировки</td>
+                  <td>стабильное поддержание параметров и предсказуемые реакции на аварии</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <details style="margin-top:12px">
+            <summary>Примечание</summary>
+            <div class="muted" style="margin-top:8px">
+              В реальных проектах перечни работ, состав сигналов и протоколы зависят от типа объекта, оборудования и требований заказчика.
+            </div>
+          </details>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div><strong>Разработчик:</strong> Куприянов Д.Р. • учебный проект</div>
+        <div class="muted">Далее: <a href="media.html">медиа</a> • <a href="contact.html">контакты</a></div>
+      </div>
+    </footer>
+  </body>
+</html>
+

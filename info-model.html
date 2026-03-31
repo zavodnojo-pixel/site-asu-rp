@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Информационная модель — Наладка АСУ ТП</title>
+    <meta name="description" content="Лаконичная информационная модель сайта: страницы, сущности, связи и сценарии." />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand">
+          <a href="index.html" aria-label="На главную">
+            <img src="assets/logo.png" alt="Логотип ASUSHKA" width="44" height="44" style="border-radius:14px; box-shadow:var(--shadow)" />
+          </a>
+          <div>
+            <div class="brand-title">Наладка АСУ ТП</div>
+            <div class="brand-subtitle">энергетические объекты • ПНР • диагностика • отчётность</div>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button class="btn btn-secondary" type="button" data-action="theme-toggle" aria-pressed="false">Тема: авто</button>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Основное меню">
+        <div class="container nav-row">
+          <a class="nav-link" href="index.html">Главная</a>
+          <a class="nav-link" href="about.html">О направлении</a>
+          <a class="nav-link" href="services.html">Работы и услуги</a>
+          <a class="nav-link" href="projects.html">Примеры</a>
+          <a class="nav-link" href="media.html">Медиа</a>
+          <a class="nav-link" href="contact.html">Контакты</a>
+          <a class="nav-link is-active" href="info-model.html">Инф. модель</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="container grid">
+        <section class="card">
+          <div class="hero">
+            <div class="pill">Документ • в стиле сайта</div>
+            <h1>Информационная модель</h1>
+            <p class="muted">
+              Лаконичное описание структуры сайта «Наладка АСУ ТП»: страницы, сущности данных, связи и ключевые сценарии использования.
+            </p>
+          </div>
+
+          <h2 style="margin-top:16px">1) Карта страниц</h2>
+          <div class="table-wrap">
+            <table aria-label="Карта страниц">
+              <thead>
+                <tr>
+                  <th style="width:200px">Страница</th>
+                  <th style="width:200px">Файл</th>
+                  <th>Содержимое / функция</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Главная</td>
+                  <td><code>index.html</code></td>
+                  <td>описание темы, возможности сайта, быстрые ссылки</td>
+                </tr>
+                <tr>
+                  <td>О направлении</td>
+                  <td><code>about.html</code></td>
+                  <td>предметная область АСУ ТП, подсистемы, документы</td>
+                </tr>
+                <tr>
+                  <td>Работы и услуги</td>
+                  <td><code>services.html</code></td>
+                  <td>перечень работ (ПНР/испытания/отчётность), карточки</td>
+                </tr>
+                <tr>
+                  <td>Примеры</td>
+                  <td><code>projects.html</code></td>
+                  <td>таблица примеров + поиск/фильтр строк (JS)</td>
+                </tr>
+                <tr>
+                  <td>Медиа</td>
+                  <td><code>media.html</code></td>
+                  <td>изображение, видео, аудио</td>
+                </tr>
+                <tr>
+                  <td>Контакты</td>
+                  <td><code>contact.html</code></td>
+                  <td>ссылки на разработчика + форма с валидацией (JS)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 style="margin-top:16px">2) Сущности данных (что «описывает» сайт)</h2>
+          <div class="media-grid">
+            <div class="card" style="box-shadow:none">
+              <h3 style="margin-top:0">Service (работа/услуга)</h3>
+              <ul>
+                <li><strong>name</strong> — название</li>
+                <li><strong>category</strong> — ПНР / испытания / отчётность</li>
+                <li><strong>description</strong> — краткое описание</li>
+                <li><strong>outputs</strong> — протокол/отчёт/акт</li>
+              </ul>
+            </div>
+            <div class="card" style="box-shadow:none">
+              <h3 style="margin-top:0">ProjectExample (пример)</h3>
+              <ul>
+                <li><strong>objectType</strong> — тип объекта</li>
+                <li><strong>subsystem</strong> — подсистема (SCADA/ПЛК/связь…)</li>
+                <li><strong>tasks</strong> — задачи</li>
+                <li><strong>result</strong> — результат</li>
+              </ul>
+            </div>
+            <div class="card" style="box-shadow:none">
+              <h3 style="margin-top:0">MediaItem (медиа)</h3>
+              <ul>
+                <li><strong>type</strong> — image / video / audio</li>
+                <li><strong>source</strong> — файл или URL</li>
+                <li><strong>caption</strong> — подпись/источник</li>
+              </ul>
+            </div>
+            <div class="card" style="box-shadow:none">
+              <h3 style="margin-top:0">ContactRequest (заявка)</h3>
+              <ul>
+                <li><strong>name</strong>, <strong>email</strong></li>
+                <li><strong>objectType</strong>, <strong>priority</strong></li>
+                <li><strong>workType</strong>, <strong>message</strong></li>
+                <li><strong>agree</strong> — согласие</li>
+              </ul>
+            </div>
+          </div>
+
+          <h2 style="margin-top:16px">3) Связи (упрощённо)</h2>
+          <ul>
+            <li><strong>services.html</strong> ↔ описывает <strong>Service</strong> (списками/карточками)</li>
+            <li><strong>projects.html</strong> ↔ показывает <strong>ProjectExample</strong> (таблица + фильтр)</li>
+            <li><strong>media.html</strong> ↔ содержит <strong>MediaItem</strong> (img/video/audio)</li>
+            <li><strong>contact.html</strong> ↔ создаёт <strong>ContactRequest</strong> (форма + проверка)</li>
+          </ul>
+
+          <h2>4) Сценарии использования</h2>
+          <ol>
+            <li><strong>Навигация</strong>: пользователь переходит по пунктам меню.</li>
+            <li><strong>Поиск</strong>: вводит текст на «Примеры» → строки таблицы фильтруются (JS).</li>
+            <li><strong>Просмотр медиа</strong>: запускает видео/аудио через стандартные controls.</li>
+            <li><strong>Форма</strong>: заполняет поля → отправка → валидация и статус (JS).</li>
+          </ol>
+
+          <details>
+            <summary>Если нужен “полный текст”</summary>
+            <div class="muted" style="margin-top:8px">
+              Расширенная версия сохранена в <code>docs/Информационная модель.md</code>, но для сдачи обычно хватает этой страницы.
+            </div>
+          </details>
+        </section>
+
+        <aside class="card">
+          <h2>JavaScript на сайте</h2>
+          <ul>
+            <li><strong>Тема</strong>: переключение авто/тёмная/светлая (с сохранением).</li>
+            <li><strong>Таблица</strong>: фильтр строк по вводу пользователя.</li>
+            <li><strong>Форма</strong>: валидация и вывод статуса.</li>
+          </ul>
+
+          <a class="btn btn-primary" href="projects.html">Открыть таблицу примеров</a>
+          <a class="btn" href="contact.html">Открыть форму</a>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div><strong>Разработчик:</strong> Куприянов Д.Р. • учебный проект</div>
+        <div class="muted">Файл‑источник: <a href="docs/Информационная модель.md">Markdown‑версия</a></div>
+      </div>
+    </footer>
+  </body>
+</html>
+

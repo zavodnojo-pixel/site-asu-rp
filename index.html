@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Главная — Наладка АСУ ТП</title>
+    <meta name="description" content="Учебный сайт: наладка объектов энергетики в части АСУ ТП. Страницы, таблицы, формы, медиа и JavaScript." />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand">
+          <img src="assets/logo.png" alt="Логотип ASUSHKA" width="44" height="44" style="border-radius:14px; box-shadow:var(--shadow)" />
+          <div>
+            <div class="brand-title">Наладка АСУ ТП</div>
+            <div class="brand-subtitle">энергетические объекты • ПНР • диагностика • отчётность</div>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button class="btn btn-secondary" type="button" data-action="theme-toggle" aria-pressed="false">Тема: авто</button>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Основное меню">
+        <div class="container nav-row">
+          <a class="nav-link is-active" href="index.html">Главная</a>
+          <a class="nav-link" href="about.html">О направлении</a>
+          <a class="nav-link" href="services.html">Работы и услуги</a>
+          <a class="nav-link" href="projects.html">Примеры</a>
+          <a class="nav-link" href="media.html">Медиа</a>
+          <a class="nav-link" href="contact.html">Контакты</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="container grid">
+        <section class="card">
+          <div class="hero">
+            <div class="pill">Учебный сайт • HTML/CSS/JS</div>
+            <h1>Наладка объектов энергетики в части АСУ ТП</h1>
+            <p class="muted">
+              Цель — показать, как может выглядеть информационная подача о пусконаладочных работах (ПНР), обследованиях, настройках и тестах
+              в системах управления технологическими процессами на энергетических объектах.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="services.html">Посмотреть перечень работ</a>
+              <a class="btn" href="info-model.html">Информационная модель</a>
+            </div>
+          </div>
+
+          <h2 style="margin-top:16px">Что есть на сайте (по заданию)</h2>
+          <ul>
+            <li><strong>Меню</strong> и навигация по минимум 5 страницам (фактически 6).</li>
+            <li><strong>Оформление текста</strong>: заголовки, выделения, блоки, раскрывающиеся секции.</li>
+            <li><strong>Списки</strong>: маркированные и нумерованные.</li>
+            <li><strong>Табличная и блочная вёрстка</strong>: таблицы + карточки/сетки.</li>
+            <li><strong>Ссылки</strong>: текстовые и графические (логотип в шапке).</li>
+            <li><strong>Медиа</strong>: изображения (SVG), видео и аудио на странице «Медиа».</li>
+            <li><strong>Форма</strong> с полями разных типов и кнопками на странице «Контакты».</li>
+            <li><strong>JavaScript</strong>: переключение темы, фильтр таблицы, проверка формы.</li>
+          </ul>
+
+          <h2>Коротко о процессе ПНР (пример структурирования)</h2>
+          <ol>
+            <li><strong>Сбор исходных данных</strong> (состав сигналов, схемы, перечни оборудования).</li>
+            <li><strong>Проверки цепей</strong> (I/O, интерфейсы, питание, заземление).</li>
+            <li><strong>Настройка</strong> контроллеров, АРМ, сетевых параметров, архивирования/трендов.</li>
+            <li><strong>Функциональные испытания</strong>: защит, блокировок, сигнализации, алгоритмов.</li>
+            <li><strong>Документация</strong>: протоколы, акты, замечания, финальные отчёты.</li>
+          </ol>
+
+          <details>
+            <summary>Подсказка по управлению</summary>
+            <div class="muted" style="margin-top:8px">
+              Попробуйте переключить тему кнопкой вверху. На странице «Примеры» есть поле поиска по таблице, а на «Контакты» — проверка формы перед «отправкой».
+              На клавиатуре удобно: <span class="kbd">Tab</span> для перехода по элементам.
+            </div>
+          </details>
+        </section>
+
+        <aside class="card">
+          <h2>Быстрые ссылки</h2>
+          <ul>
+            <li><a href="projects.html">Таблица примеров работ</a></li>
+            <li><a href="media.html">Видео и аудио</a></li>
+            <li><a href="contact.html">Форма заявки</a></li>
+          </ul>
+
+          <h3>Полезные определения</h3>
+          <p class="muted">
+            <strong>АСУ ТП</strong> — комплекс технических и программных средств для автоматизации управления технологическими процессами.
+          </p>
+          <p class="muted">
+            <strong>ПНР</strong> — комплекс работ по подготовке оборудования и ПО к штатной эксплуатации.
+          </p>
+
+          <h3>Графическая ссылка</h3>
+          <a class="btn" href="about.html" aria-label="Перейти на страницу О направлении">
+            <img src="assets/logo.png" alt="" width="20" height="20" style="border-radius:6px" />
+            О направлении АСУ ТП
+          </a>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div><strong>Разработчик:</strong> Куприянов Д.Р. • учебный проект</div>
+        <div class="muted">
+          Ссылки: <a href="contact.html">контакты</a> • <a href="info-model.html">информационная модель</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+

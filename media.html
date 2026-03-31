@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Медиа — Наладка АСУ ТП</title>
+    <meta name="description" content="Вставка графических объектов, видео и аудио." />
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand">
+          <a href="index.html" aria-label="На главную">
+            <img src="assets/logo.png" alt="Логотип ASUSHKA" width="44" height="44" style="border-radius:14px; box-shadow:var(--shadow)" />
+          </a>
+          <div>
+            <div class="brand-title">Наладка АСУ ТП</div>
+            <div class="brand-subtitle">энергетические объекты • ПНР • диагностика • отчётность</div>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button class="btn btn-secondary" type="button" data-action="theme-toggle" aria-pressed="false">Тема: авто</button>
+        </div>
+      </div>
+
+      <nav class="site-nav" aria-label="Основное меню">
+        <div class="container nav-row">
+          <a class="nav-link" href="index.html">Главная</a>
+          <a class="nav-link" href="about.html">О направлении</a>
+          <a class="nav-link" href="services.html">Работы и услуги</a>
+          <a class="nav-link" href="projects.html">Примеры</a>
+          <a class="nav-link is-active" href="media.html">Медиа</a>
+          <a class="nav-link" href="contact.html">Контакты</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="container grid">
+        <section class="card">
+          <h1 style="margin:0 0 10px">Медиа (изображения, видео, аудио)</h1>
+          <p class="muted">
+            Тут показаны примеры вставки графических объектов, видео и аудио. Для учебной версии используется открытый контент по ссылкам (источники указаны).
+          </p>
+
+          <h2>Графический объект</h2>
+          <div class="media-grid">
+            <figure class="media-figure">
+              <img src="assets/logo.png" alt="Логотип ASUSHKA (локальный файл)" />
+              <figcaption>Локальный логотип (PNG) из папки <code>assets</code> (пример вставки изображения).</figcaption>
+            </figure>
+            <figure class="media-figure">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Voltage_transformer_110kV.jpg/640px-Voltage_transformer_110kV.jpg"
+                alt="Фотография оборудования (пример внешнего изображения)"
+                loading="lazy"
+              />
+              <figcaption>
+                Внешнее изображение (Wikimedia). Источник: <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.
+              </figcaption>
+            </figure>
+          </div>
+
+          <h2 style="margin-top:16px">Видео (пример)</h2>
+          <p class="muted">
+            Вставка видео может использовать локальные файлы (в папке проекта) или внешние источники. Ниже — пример видео по прямой ссылке.
+          </p>
+          <video controls preload="metadata" style="width:100%; border-radius:14px; border:1px solid var(--border); background:color-mix(in srgb, var(--panel) 92%, transparent)">
+            <source src="https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2e/Wind_turbine.webm/Wind_turbine.webm.720p.webm" type="video/webm" />
+            Ваш браузер не поддерживает видео. Можно открыть по ссылке:
+            <a href="https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2e/Wind_turbine.webm/Wind_turbine.webm.720p.webm" target="_blank" rel="noopener noreferrer">видео</a>.
+          </video>
+          <div class="hint">Источник видео: Wikimedia Commons (пример внешнего видео).</div>
+
+          <h2 style="margin-top:16px">Аудио (пример)</h2>
+          <p class="muted">
+            Аудио часто используют для уведомлений (например, звуковая сигнализация). Ниже — пример вставки аудио.
+          </p>
+          <audio controls preload="metadata" style="width:100%">
+            <source src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Beep-09.ogg" type="audio/ogg" />
+            Ваш браузер не поддерживает аудио. Можно открыть по ссылке:
+            <a href="https://upload.wikimedia.org/wikipedia/commons/4/4f/Beep-09.ogg" target="_blank" rel="noopener noreferrer">аудио</a>.
+          </audio>
+          <div class="hint">Источник аудио: Wikimedia Commons (пример внешнего аудио).</div>
+        </section>
+
+        <aside class="card">
+          <h2>Совет для сдачи</h2>
+          <p class="muted">
+            Если преподаватель требует «всё локально», можно скачать видео/аудио в папку проекта (например, <code>assets</code>) и заменить ссылки в тегах
+            <code>&lt;video&gt;</code> / <code>&lt;audio&gt;</code>.
+          </p>
+          <a class="btn btn-primary" href="contact.html">Перейти к форме</a>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div><strong>Разработчик:</strong> Куприянов Д.Р. • учебный проект</div>
+        <div class="muted">Далее: <a href="contact.html">контакты</a></div>
+      </div>
+    </footer>
+  </body>
+</html>
+
